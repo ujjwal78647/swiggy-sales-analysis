@@ -68,8 +68,8 @@ The dashboard displays the following metrics:
 
 | File | Description |
 |---|---|
-| `Swiggy Sales Data (3).xlsx` | Excel workbook containing the dashboard and associated data |
-| `dashboard-swiggy.png.jpg` | Dashboard preview image |
+| `Swiggy_Sales_Analysis.xlsx` | Excel workbook containing the dashboard and associated data |
+| `dashboard-swiggy.jpg` | Dashboard preview image |
 | `README.md` | Project documentation |
 
 ## 🚀 How to Explore the Project
