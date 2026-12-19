@@ -4,7 +4,7 @@ An Excel-based sales analysis project exploring food-delivery performance throug
 
 ## 📊 Dashboard Preview
 
-![Swiggy Sales Dashboard](dashboard-swiggy.png.jpg)
+![Swiggy Sales Dashboard](dashboard-swiggy.jpg)
 
 ## 📌 Project Overview
 
